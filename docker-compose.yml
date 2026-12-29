@@ -1,0 +1,45 @@
+# Local services only. The e2e run starts its own copy on other ports.
+name: ayurfind
+
+services:
+  postgres:
+    # PostGIS 3.6 matches Amazon RDS. The 3.7 image has features RDS does not.
+    image: postgis/postgis:18-3.6
+    environment:
+      POSTGRES_USER: ayurfind
+      POSTGRES_PASSWORD: ayurfind-local
+      POSTGRES_DB: ayurfind
+    ports: ['127.0.0.1:${POSTGRES_PORT:-5432}:5432']
+    volumes: ['postgres:/var/lib/postgresql']
+    healthcheck:
+      # Over TCP, so the temporary server used during first start does not count as ready.
+      test: ['CMD-SHELL', 'pg_isready -h 127.0.0.1 -U ayurfind -d ayurfind']
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  valkey:
+    image: valkey/valkey:9.0
+    # BullMQ loses jobs if the cache is allowed to evict keys.
+    command: ['valkey-server', '--maxmemory-policy', 'noeviction', '--appendonly', 'yes']
+    ports: ['127.0.0.1:${VALKEY_PORT:-6379}:6379']
+    volumes: ['valkey:/data']
+    healthcheck:
+      test: ['CMD', 'valkey-cli', 'ping']
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  storage:
+    image: rustfs/rustfs:1.1.0
+    environment:
+      RUSTFS_ACCESS_KEY: ayurfind
+      RUSTFS_SECRET_KEY: ayurfind-local
+      RUSTFS_REGION: ap-south-1
+    ports: ['127.0.0.1:${STORAGE_PORT:-9000}:9000']
+    volumes: ['storage:/data']
+
+volumes:
+  postgres:
+  valkey:
+  storage:
