@@ -1,0 +1,67 @@
+packages:
+  - apps/*
+  - packages/*
+  - e2e
+
+# Exact versions only. The tested set and the reasons are in docs/versions.md.
+savePrefix: ''
+strictPeerDependencies: true
+engineStrict: true
+
+# Refuse packages published less than three days ago, so a hijacked release has time to be caught.
+minimumReleaseAge: 4320
+minimumReleaseAgeStrict: true
+
+# No dependency may run an install script. Everything here works without one.
+allowBuilds:
+  '@parcel/watcher': false
+  '@scarf/scarf': false
+  '@swc/core': false
+  cpu-features: false
+  esbuild: false
+  msgpackr-extract: false
+  protobufjs: false
+  ssh2: false
+
+catalog:
+  '@aws-sdk/client-s3': 3.1197.0
+  '@axe-core/playwright': 4.14.1
+  '@better-auth/drizzle-adapter': 1.7.32
+  '@eslint/js': 10.0.1
+  '@nestjs/bullmq': 12.1.0
+  '@nestjs/common': 12.7.6
+  '@nestjs/core': 12.7.6
+  '@nestjs/platform-fastify': 12.7.6
+  '@nestjs/swagger': 12.2.0
+  '@nestjs/testing': 12.7.6
+  '@next/eslint-plugin-next': 16.5.3
+  '@playwright/test': 1.66.1
+  '@tailwindcss/postcss': 4.3.5
+  '@testcontainers/postgresql': 12.2.4
+  '@thallesp/nestjs-better-auth': 2.8.1
+  '@types/node': 26.6.12
+  '@types/pg': 8.23.1
+  '@types/react': 19.3.4
+  '@types/react-dom': 19.3.0
+  better-auth: 1.7.32
+  bullmq: 6.9.2
+  drizzle-kit: 0.31.11
+  drizzle-orm: 0.45.4
+  eslint: 10.17.0
+  eslint-plugin-react-hooks: 7.1.1
+  ioredis: 6.2.0
+  next: 16.5.3
+  next-intl: 4.17.5
+  pg: 8.23.1
+  prettier: 3.10.3
+  react: 19.3.1
+  react-dom: 19.3.1
+  reflect-metadata: 0.2.2
+  rxjs: 7.8.2
+  tailwindcss: 4.3.5
+  testcontainers: 12.2.4
+  turbo: 2.11.17
+  typescript: 6.0.3
+  typescript-eslint: 8.77.0
+  vitest: 5.1.2
+  zod: 4.6.7

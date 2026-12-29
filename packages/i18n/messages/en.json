@@ -1,0 +1,16 @@
+{
+  "common": {
+    "siteName": "ayurfind",
+    "language": "Language",
+    "english": "English",
+    "hindi": "हिन्दी"
+  },
+  "home": {
+    "title": "Find Ayurveda care across India",
+    "intro": "This is an early test page. The listings below are made up.",
+    "nearby": "Places near New Delhi",
+    "distance": "{km, number, ::.0} km away",
+    "empty": "No places to show yet.",
+    "unavailable": "Places cannot be loaded right now. Please try again shortly."
+  }
+}

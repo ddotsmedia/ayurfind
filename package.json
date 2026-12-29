@@ -1,0 +1,32 @@
+{
+  "name": "ayurfind",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=26.15.0 <27"
+  },
+  "scripts": {
+    "dev": "node tools/dev.ts",
+    "build": "turbo run build",
+    "check": "node tools/check.ts",
+    "format": "prettier --write . --log-level warn",
+    "test:int": "turbo run build --filter=@ayurfind/server --output-logs=errors-only && vitest run --project integration",
+    "e2e": "node tools/e2e.ts",
+    "db:generate": "pnpm --filter @ayurfind/db generate",
+    "db:migrate": "pnpm --filter @ayurfind/db migrate",
+    "db:seed": "pnpm --filter @ayurfind/db seed"
+  },
+  "devDependencies": {
+    "@eslint/js": "catalog:",
+    "@next/eslint-plugin-next": "catalog:",
+    "@types/node": "catalog:",
+    "eslint": "catalog:",
+    "eslint-plugin-react-hooks": "catalog:",
+    "prettier": "catalog:",
+    "turbo": "catalog:",
+    "typescript": "catalog:",
+    "typescript-eslint": "catalog:",
+    "vitest": "catalog:"
+  }
+}

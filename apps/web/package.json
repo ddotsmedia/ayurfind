@@ -1,0 +1,29 @@
+{
+  "name": "@ayurfind/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "typecheck": "next typegen && tsc --noEmit",
+    "dev": "next dev",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@ayurfind/contracts": "workspace:*",
+    "@ayurfind/i18n": "workspace:*",
+    "@ayurfind/ui": "workspace:*",
+    "next": "catalog:",
+    "next-intl": "catalog:",
+    "server-only": "0.0.1",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "catalog:",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "tailwindcss": "catalog:"
+  }
+}

@@ -1,0 +1,9 @@
+/* Neutral temporary theme. WP10 replaces these values with the approved brand. */
+@theme {
+  --color-page: #fafaf9;
+  --color-ink: #1c1917;
+  --color-muted: #57534e;
+  --color-line: #d6d3d1;
+  --color-accent: #166534;
+  --font-sans: system-ui, 'Noto Sans', 'Noto Sans Devanagari', sans-serif;
+}
