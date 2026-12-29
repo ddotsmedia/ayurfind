@@ -16,6 +16,7 @@ ayurfind is completely separate from AyurConnect: no shared code, data, accounts
 | ------------------ | ------------------------------------------------------------------------------ |
 | `pnpm dev`         | Starts everything locally (copy `.env.example` to `.env` first)                |
 | `pnpm check`       | Build, format, lint, types and unit tests                                      |
+| `pnpm policy`      | Secrets, module boundaries, AyurConnect name, migrations, dependency audit     |
 | `pnpm test:int`    | Tests with a real database, cache and file storage in Docker                   |
 | `pnpm e2e`         | Browser tests on a separate copy of the services                               |
 | `pnpm format`      | Fixes formatting                                                               |

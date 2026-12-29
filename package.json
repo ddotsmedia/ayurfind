@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "node tools/dev.ts",
     "build": "turbo run build",
+    "policy": "node tools/policy.ts",
     "check": "node tools/check.ts",
     "format": "prettier --write . --log-level warn",
     "test:int": "turbo run build --filter=@ayurfind/server --output-logs=errors-only && vitest run --project integration",
