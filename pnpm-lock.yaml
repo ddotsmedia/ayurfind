@@ -244,8 +244,8 @@ catalogs:
       specifier: 1.7.32
       version: 1.7.32
     bullmq:
-      specifier: 6.9.2
-      version: 6.9.2
+      specifier: 6.9.7
+      version: 6.9.7
     drizzle-kit:
       specifier: 0.31.11
       version: 0.31.11
@@ -480,7 +480,7 @@ importers:
         version: 1.7.32(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(drizzle-orm@0.45.4(@types/pg@8.23.1)(kysely@0.29.10)(pg@8.23.1))
       '@nestjs/bullmq':
         specifier: 'catalog:'
-        version: 12.1.0(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(rxjs@7.8.2))(bullmq@6.9.2(ioredis@6.2.0)(pg@8.23.1))
+        version: 12.1.0(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(rxjs@7.8.2))(bullmq@6.9.7(ioredis@6.2.0)(pg@8.23.1))
       '@nestjs/common':
         specifier: 'catalog:'
         version: 12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)
@@ -501,7 +501,7 @@ importers:
         version: 1.7.32(@types/react@19.3.4)(drizzle-kit@0.31.11)(drizzle-orm@0.45.4(@types/pg@8.23.1)(kysely@0.29.10)(pg@8.23.1))(next@16.5.3(@babel/core@7.29.21)(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(pg@8.23.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))
       bullmq:
         specifier: 'catalog:'
-        version: 6.9.2(ioredis@6.2.0)(pg@8.23.1)
+        version: 6.9.7(ioredis@6.2.0)(pg@8.23.1)
       drizzle-orm:
         specifier: 'catalog:'
         version: 0.45.4(@types/pg@8.23.1)(kysely@0.29.10)(pg@8.23.1)
@@ -2725,8 +2725,8 @@ packages:
     resolution: {integrity: sha512-lHblz4ahamxpTmnsk+MNTRWsjYKv965MwOrSJyeD588rR3Jcu7swE+0wN5F+PbL5cjgu/9ObkhfzEPuofEMwLA==}
     engines: {node: '>=10.0.0'}
 
-  bullmq@6.9.2:
-    resolution: {integrity: sha512-jZegPBQTfbl4OqFqacO0q7FkKb9koPgtd4eASAZFF8kJnWB9/2lpL6kKfZZvkagqUp6MCGd6W1bNc6hvswRPUg==}
+  bullmq@6.9.7:
+    resolution: {integrity: sha512-CfApDdA3WKLY14rDfITJi9zSWi8E0j5DK13srYWoBEvCRvqZ3WGJBxSrG+Ua64+sJZNryYYAb9XWZ9rbNDx1EA==}
     engines: {node: '>=14.18.0'}
     peerDependencies:
       bullmq-otel: '>=2.0.0'
@@ -2789,8 +2789,8 @@ packages:
     resolution: {integrity: sha512-9IkYqtX3YHPCzoVg1Py+o9057a3i0fp7S530UWokCSaFVTc7CwXPRiOjRjBQQ18ZCNafx78YfnG+HALxtVmOGA==}
     engines: {node: '>=10.0.0'}
 
-  cron-parser@5.10.7:
-    resolution: {integrity: sha512-ST6Y7vq40qyah/5sGTKpj2DpABiRL9khy8xC+amICUXbwAWXzzzWs11wxyV/hG+SVQHMLyUKRxBZpqElsJo8+Q==}
+  cron-parser@5.11.0:
+    resolution: {integrity: sha512-xdyeE3iQWwgRPaS3DJfVD/ZJ5doAdR6xZ8nSXxwWhfupKAUJ32kJKSYGycYl7BWNWoZUXsXKnizs/GcR2DkHyA==}
     engines: {node: '>=18'}
 
   cross-spawn@7.1.2:
@@ -5017,12 +5017,12 @@ snapshots:
       '@nestjs/core': 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(rxjs@7.8.2)
       tslib: 2.9.1
 
-  '@nestjs/bullmq@12.1.0(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(rxjs@7.8.2))(bullmq@6.9.2(ioredis@6.2.0)(pg@8.23.1))':
+  '@nestjs/bullmq@12.1.0(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(rxjs@7.8.2))(bullmq@6.9.7(ioredis@6.2.0)(pg@8.23.1))':
     dependencies:
       '@nestjs/bull-shared': 12.1.0(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(rxjs@7.8.2))
       '@nestjs/common': 12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core': 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(rxjs@7.8.2)
-      bullmq: 6.9.2(ioredis@6.2.0)(pg@8.23.1)
+      bullmq: 6.9.7(ioredis@6.2.0)(pg@8.23.1)
       tslib: 2.9.1
 
   '@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)':
@@ -5867,9 +5867,9 @@ snapshots:
   buildcheck@0.0.7:
     optional: true
 
-  bullmq@6.9.2(ioredis@6.2.0)(pg@8.23.1):
+  bullmq@6.9.7(ioredis@6.2.0)(pg@8.23.1):
     dependencies:
-      cron-parser: 5.10.7
+      cron-parser: 5.11.0
       msgpackr: 2.1.4
       node-abort-controller: 3.1.1
       semver: 7.8.6
@@ -5920,7 +5920,7 @@ snapshots:
       nan: 2.30.0
     optional: true
 
-  cron-parser@5.10.7:
+  cron-parser@5.11.0:
     dependencies:
       luxon: 3.7.2
 
