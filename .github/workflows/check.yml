@@ -44,3 +44,33 @@ jobs:
           name: browser-report
           path: e2e/playwright-report
           retention-days: 7
+
+  policy:
+    name: policy
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      # Full history, so the migration check can compare with main.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: pnpm/action-setup@9bbca1e9dc2902adb87e8780fe5c98796985a62d # v6.1.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+      - run: pnpm policy
+
+  image:
+    strategy:
+      fail-fast: false
+      matrix:
+        app: [api, web, worker]
+    name: image ${{ matrix.app }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: docker build --file apps/${{ matrix.app }}/Dockerfile --tag ayurfind-${{ matrix.app }}:ci .
