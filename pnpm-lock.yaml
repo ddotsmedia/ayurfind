@@ -211,8 +211,8 @@ catalogs:
       specifier: 12.2.0
       version: 12.2.0
     '@nestjs/testing':
-      specifier: 12.7.6
-      version: 12.7.6
+      specifier: 12.8.0
+      version: 12.8.0
     '@next/eslint-plugin-next':
       specifier: 16.5.3
       version: 16.5.3
@@ -523,7 +523,7 @@ importers:
         version: 3.1197.0
       '@nestjs/testing':
         specifier: 'catalog:'
-        version: 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(rxjs@7.8.2))
+        version: 12.8.0(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(rxjs@7.8.2))
       '@testcontainers/postgresql':
         specifier: 'catalog:'
         version: 12.2.4(bare-buffer@3.7.4)
@@ -1718,8 +1718,8 @@ packages:
       typescript:
         optional: true
 
-  '@nestjs/testing@12.7.6':
-    resolution: {integrity: sha512-Ljim5odS1Qbe2f51oFOn/RHPqvBg8Y2LTcqS8589sS+MrrJA8Svb8MwvdTWyDBqiXQdfQOAvMYbkAr8CHjiBGg==}
+  '@nestjs/testing@12.8.0':
+    resolution: {integrity: sha512-hbDS2qWglzgnKtR2Pa/EPZGn+EXL5cUKsryADqv/NARf2uXMe56JAa6ahf8NK+vBb5eoyh3t08lJgoFtYbg+Mw==}
     peerDependencies:
       '@nestjs/common': ^12.0.0
       '@nestjs/core': ^12.0.0
@@ -5085,7 +5085,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  '@nestjs/testing@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(rxjs@7.8.2))':
+  '@nestjs/testing@12.8.0(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(rxjs@7.8.2))':
     dependencies:
       '@nestjs/common': 12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core': 12.7.6(@nestjs/common@12.7.6(reflect-metadata@0.2.2)(rxjs@7.8.2))(reflect-metadata@0.2.2)(rxjs@7.8.2)
